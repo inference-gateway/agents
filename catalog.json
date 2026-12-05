@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-16T16:07:17.586Z",
+  "updated": "2026-12-05T20:06:56Z",
   "agents": [
     {
       "apiVersion": "adl.inference-gateway.com/v1",
@@ -2492,5 +2492,6 @@
         "fetchedAt": "2026-11-16T16:07:17.586Z"
       }
     }
-  ]
+  ],
+  "release": "0.1.6"
 }

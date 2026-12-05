@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.1.6](https://github.com/inference-gateway/agents/compare/v0.1.5...v0.1.6) (2026-12-05)
+
+### 👷 CI
+
+* align Dependabot schedule and grouping ([#115](https://github.com/inference-gateway/agents/issues/115)) ([eab605f](https://github.com/inference-gateway/agents/commit/eab605f7c7ae4a97361828deb2fa5a950452a77d))
+* set up orchestrators from repos.yaml ([#118](https://github.com/inference-gateway/agents/issues/118)) ([48f961c](https://github.com/inference-gateway/agents/commit/48f961ca1525f88a0e2c36332ae6923f303d0892))
+
+### 📚 Documentation
+
+* **agents:** document no-op catalog builds ([#119](https://github.com/inference-gateway/agents/issues/119)) ([4c883c1](https://github.com/inference-gateway/agents/commit/4c883c17c1253bded1bc3c33af2de0b6c271e9c7))
+
+### 🔧 Miscellaneous
+
+* **catalog:** rebuild catalog.json [skip ci] ([#117](https://github.com/inference-gateway/agents/issues/117)) ([c1dc0b2](https://github.com/inference-gateway/agents/commit/c1dc0b22e6c924ddb9349aeb3510d6d0f16afb92))
+* **deps:** bump actions/create-github-app-token ([#120](https://github.com/inference-gateway/agents/issues/120)) ([8ba34bf](https://github.com/inference-gateway/agents/commit/8ba34bfb7cd0f04252e6259c64adead870f8846e))
+* **deps:** bump claude-code 2.1.308 -> 2.1.318 ([#112](https://github.com/inference-gateway/agents/issues/112)) ([147b9e6](https://github.com/inference-gateway/agents/commit/147b9e6bfdd4bf707b482c88972ee47c72ae9c93))
+* **deps:** bump flox dependencies to latest ([#113](https://github.com/inference-gateway/agents/issues/113)) ([249c06c](https://github.com/inference-gateway/agents/commit/249c06c2d2bbec4282f487ef7ee4d7526b2a4121))
+* **deps:** bump flox dependencies to latest ([#114](https://github.com/inference-gateway/agents/issues/114)) ([3d706e0](https://github.com/inference-gateway/agents/commit/3d706e0fde0f9d235aa8ba489427798be09a0b8a))
+* **deps:** bump prettier from 3.9.10 to 3.10.1 in the npm group ([#116](https://github.com/inference-gateway/agents/issues/116)) ([7181693](https://github.com/inference-gateway/agents/commit/71816936eb9ef40265110a541b3210bbe5da0e5e))
+
 ## [0.1.5](https://github.com/inference-gateway/agents/compare/v0.1.4...v0.1.5) (2026-11-10)
 
 ### 👷 CI
