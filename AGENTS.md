@@ -30,7 +30,7 @@ agent-facing change made here is editing `agents.yaml`.
 ## Commands
 
 ```bash
-npm ci                 # install deps (Node ^24.15.0)
+npm ci                 # install deps (Node ^24.22.3)
 npm test               # node:test unit checks for the build script
 npm run build          # fetch + validate + write catalog.json (needs network)
 npm run format         # prettier on **/*.md (write)
